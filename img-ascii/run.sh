@@ -1,0 +1,1 @@
+gcc main.c stb_impl.c -o main
